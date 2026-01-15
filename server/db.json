@@ -1,0 +1,32 @@
+{
+  "Expense": [
+    {
+      "id": "0454",
+      "amount": "300",
+      "category": "Petroleum ",
+      "despt": "I have filled petrol of 3 liter yesterday! \n",
+      "date": "24/4/2025"
+    },
+    {
+      "id": "32d1",
+      "amount": "345",
+      "category": "Fruits ",
+      "despt": "Apple, Papaya, Orange, Mangoes ",
+      "date": "24/4/2025"
+    },
+    {
+      "id": "a75e",
+      "amount": "179",
+      "category": "Dreams 11 ",
+      "despt": "RCB Vs RR",
+      "date": "24/4/2025"
+    },
+    {
+      "id": "90e8",
+      "amount": "325",
+      "category": "Kurta",
+      "despt": "I have buy it from Amazon for convocation function ",
+      "date": "25/4/2025"
+    }
+  ]
+}
